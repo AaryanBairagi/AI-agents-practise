@@ -1,0 +1,13 @@
+langchain
+langgraph
+dotenv
+ipykernel
+langchain-groq
+langchain-google-genai
+chromadb
+langchain_community
+pypdf
+langchain_chroma
+langchain_huggingface
+sentence-transformers
+langchain_tavily
