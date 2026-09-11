@@ -11,3 +11,4 @@ langchain_chroma
 langchain_huggingface
 sentence-transformers
 langchain_tavily
+ddgs
