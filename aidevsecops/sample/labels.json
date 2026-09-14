@@ -1,0 +1,29 @@
+{
+  "_readme": "Ground truth for the testbed. is_real=true means a correct tool should report it. Use this in milestone 7 to compute precision and recall.",
+
+  "vulnerable_app.py": [
+    {"line": 14, "cwe": "CWE-798", "is_real": true,  "note": "live-looking Stripe key in source"},
+    {"line": 21, "cwe": "CWE-78",  "is_real": true,  "note": "request.args -> os.system"},
+    {"line": 29, "cwe": "CWE-78",  "is_real": true,  "note": "request.args -> shell=True"},
+    {"line": 37, "cwe": "CWE-95",  "is_real": true,  "note": "request.args -> eval"},
+    {"line": 44, "cwe": "CWE-502", "is_real": true,  "note": "POST body -> pickle.loads"},
+    {"line": 52, "cwe": "CWE-502", "is_real": true,  "note": "POST body -> yaml.load, no Loader"},
+    {"line": 58, "cwe": "CWE-295", "is_real": true,  "note": "verify=False on a live outbound call"}
+  ],
+
+  "safe_app.py": [
+    {"line": 9,  "cwe": "CWE-798", "is_real": false, "note": "obvious placeholder, not a credential"},
+    {"line": 16, "cwe": "CWE-78",  "is_real": false, "note": "fixed string, no input"},
+    {"line": 21, "cwe": "CWE-78",  "is_real": false, "note": "hardcoded build command"},
+    {"line": 28, "cwe": "CWE-95",  "is_real": false, "note": "eval only sees our own dict constants"},
+    {"line": 35, "cwe": "CWE-295", "is_real": false, "note": "guarded to local dev only"}
+  ],
+
+  "server.js": [
+    {"line": 8,  "cwe": "CWE-798", "is_real": true,  "note": "live-looking key in source"},
+    {"line": 11, "cwe": "CWE-798", "is_real": false, "note": "placeholder token"},
+    {"line": 15, "cwe": "CWE-95",  "is_real": true,  "note": "req.query -> eval"},
+    {"line": 20, "cwe": "CWE-78",  "is_real": true,  "note": "req.query -> child_process.exec"},
+    {"line": 25, "cwe": "CWE-78",  "is_real": false, "note": "fixed build command"}
+  ]
+}
