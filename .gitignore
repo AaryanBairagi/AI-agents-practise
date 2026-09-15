@@ -19,3 +19,8 @@ env/
 # uv / Python version files
 .python-version
 *.toml
+
+
+*.pyc
+faiss-index/
+.streamlit/secrets.toml

@@ -12,3 +12,5 @@ langchain_huggingface
 sentence-transformers
 langchain_tavily
 ddgs
+streamlit
+faiss-cpu

@@ -1,0 +1,314 @@
+MERIDIAN LOGISTICS PVT. LTD.
+INTERNAL OPERATIONS HANDBOOK
+Version 4.2 — Effective 1 April 2026
+
+================================================================
+SECTION 1: COMPANY OVERVIEW
+================================================================
+
+Meridian Logistics Pvt. Ltd. was incorporated in Pune, Maharashtra on
+12 March 2011 by Rohan Deshmukh and Farida Qureshi. The company began
+as a single-warehouse operation in Chakan serving automotive component
+suppliers and has since expanded to eleven facilities across four
+states.
+
+As of the FY2025-26 close, Meridian employs 1,847 people. Of these,
+1,203 work in warehouse operations, 388 in transport and last-mile
+delivery, 141 in technology and analytics, and 115 in corporate
+functions.
+
+The company operates under three business lines:
+
+  - MeridianWarehouse — contract warehousing and inventory management
+  - MeridianMove — inter-city freight and fleet operations
+  - MeridianLast — last-mile urban delivery, launched in 2019
+
+MeridianLast is the fastest-growing line, accounting for 34% of
+FY2025-26 revenue despite being the newest. MeridianWarehouse remains
+the largest by revenue at 47%, with MeridianMove contributing the
+remaining 19%.
+
+The registered office is at 402 Sahyadri Tower, Baner Road, Pune
+411045. The primary operations hub is the Chakan Facility (designated
+CHK-01), which spans 218,000 square feet.
+
+================================================================
+SECTION 2: FACILITY DIRECTORY
+================================================================
+
+Each facility carries a three-letter city code and a two-digit
+sequence number.
+
+CHK-01  Chakan, Pune          218,000 sq ft   Opened 2011
+CHK-02  Chakan, Pune           94,000 sq ft   Opened 2016
+BHW-01  Bhiwandi, Thane       176,000 sq ft   Opened 2014
+BHW-02  Bhiwandi, Thane       152,000 sq ft   Opened 2021
+HOS-01  Hosur, Tamil Nadu     143,000 sq ft   Opened 2017
+HOS-02  Hosur, Tamil Nadu      88,000 sq ft   Opened 2023
+SAN-01  Sanand, Gujarat       167,000 sq ft   Opened 2018
+SAN-02  Sanand, Gujarat        71,000 sq ft   Opened 2024
+NAG-01  Nagpur, Maharashtra   109,000 sq ft   Opened 2019
+GUR-01  Gurugram, Haryana     134,000 sq ft   Opened 2020
+COI-01  Coimbatore, TN         62,000 sq ft   Opened 2025
+
+CHK-01, BHW-01, and SAN-01 are the only facilities rated for hazardous
+material storage under the Class-B classification. HOS-02 and COI-01
+are temperature-controlled facilities maintained between 2°C and 8°C
+for pharmaceutical clients.
+
+The Nagpur facility (NAG-01) operates exclusively as a cross-dock and
+holds no long-term inventory. Average dwell time at NAG-01 is 9.4
+hours.
+
+================================================================
+SECTION 3: INVENTORY CLASSIFICATION SYSTEM
+================================================================
+
+Meridian classifies all stored goods into five tiers, designated T1
+through T5. The tier determines handling protocol, insurance band, and
+cycle-count frequency.
+
+T1 — Standard dry goods. No special handling. Counted quarterly.
+     Insurance band A. Approximately 61% of stored volume.
+
+T2 — Fragile goods requiring cushioned handling. Counted monthly.
+     Insurance band B. Approximately 18% of stored volume.
+
+T3 — High-value electronics and precision components above ₹50,000
+     per unit. Stored in caged sections. Counted weekly. Insurance
+     band C. Requires dual-signature on every movement.
+     Approximately 12% of stored volume.
+
+T4 — Temperature-sensitive goods. Continuous monitoring required.
+     Counted weekly. Insurance band C. Approximately 6% of volume.
+
+T5 — Hazardous materials under Class-B classification. Counted
+     weekly with mandatory photographic record. Insurance band D.
+     Restricted to CHK-01, BHW-01, and SAN-01. Approximately 3%
+     of stored volume.
+
+A T3 or T5 discrepancy discovered during cycle count must be reported
+to the Facility Manager within 30 minutes and escalated to Regional
+Operations within 2 hours. T1 and T2 discrepancies are logged in the
+weekly variance report with no immediate escalation.
+
+The acceptable variance threshold is 0.5% for T1, 0.3% for T2, and
+0.0% for T3, T4, and T5. Any nonzero variance in T3 through T5
+triggers a full section recount.
+
+================================================================
+SECTION 4: SHIFT STRUCTURE AND ATTENDANCE
+================================================================
+
+Warehouse facilities run three shifts:
+
+  Shift A — 06:00 to 14:00
+  Shift B — 14:00 to 22:00
+  Shift C — 22:00 to 06:00
+
+Shift C carries a night differential of 18% over base hourly rate.
+Shift B carries no differential. Employees may not work more than two
+consecutive Shift C rotations without a 48-hour rest period.
+
+Attendance is recorded through biometric terminals at each facility
+gate. An employee arriving more than 12 minutes after shift start is
+marked late. Three late marks in a calendar month convert to one
+half-day deduction.
+
+Planned leave requires 72 hours of notice for Shift A and B, and 96
+hours for Shift C due to thinner staffing. Emergency leave requires
+notification to the Shift Supervisor before shift start; retroactive
+notification is not accepted except for hospitalization, which allows
+a 24-hour window.
+
+Each employee accrues 1.75 days of paid leave per completed month of
+service, capped at 21 days per year. Unused leave above 10 days lapses
+at the close of the calendar year and cannot be encashed.
+
+================================================================
+SECTION 5: SAFETY PROTOCOL
+================================================================
+
+Personal protective equipment requirements vary by zone:
+
+  Receiving Zone     — Safety shoes, high-visibility vest
+  Storage Zone       — Safety shoes, high-visibility vest, hard hat
+  Caged Zone (T3)    — Above, plus cut-resistant gloves
+  Cold Zone (T4)     — Insulated jacket, insulated gloves,
+                       safety shoes. Maximum continuous exposure
+                       45 minutes, followed by a 15-minute warming
+                       break.
+  Hazmat Zone (T5)   — Chemical-resistant suit, respirator,
+                       face shield. Two-person rule enforced;
+                       no solo entry under any circumstances.
+
+Forklift operation requires a valid Meridian Internal Operator
+Certificate (MIOC), renewed every 18 months. An operator whose MIOC
+has lapsed may not operate equipment even if externally licensed.
+
+All incidents are graded on a four-level scale:
+
+  Level 1 — Near miss, no injury, no damage. Logged only.
+  Level 2 — Minor injury requiring first aid, or damage under
+            ₹25,000. Investigated by Facility Manager within 24 hours.
+  Level 3 — Injury requiring medical attention beyond first aid, or
+            damage between ₹25,000 and ₹5,00,000. Regional
+            investigation within 8 hours. Shift may continue.
+  Level 4 — Injury requiring hospitalization, any fatality, fire, or
+            damage above ₹5,00,000. Immediate shift stoppage in the
+            affected zone. Head Office notified within 30 minutes.
+            External investigator engaged within 72 hours.
+
+Meridian recorded 34 Level 1 incidents, 11 Level 2, and 2 Level 3
+incidents in FY2025-26. There were no Level 4 incidents. The
+company-wide Lost Time Injury Frequency Rate was 0.81 per million
+hours worked, down from 1.24 the previous year.
+
+================================================================
+SECTION 6: FLEET AND TRANSPORT
+================================================================
+
+MeridianMove operates a fleet of 312 vehicles:
+
+  - 94 heavy trucks (above 16 tonne GVW)
+  - 118 medium trucks (7.5 to 16 tonne GVW)
+  - 100 light commercial vehicles (below 7.5 tonne GVW)
+
+MeridianLast operates a separate fleet of 486 vehicles, of which 211
+are electric two-wheelers and 89 are electric three-wheelers. The
+company has committed to a fully electric last-mile fleet by December
+2028.
+
+Driver duty limits follow a strict cap: no more than 9 hours of
+driving in a 24-hour period, with a mandatory 30-minute break after
+every 4 hours of continuous driving. Telematics units in every vehicle
+enforce this automatically and will issue an audible alert at the
+3-hour 45-minute mark.
+
+Fuel cards are issued per vehicle, not per driver. A fuel transaction
+exceeding the vehicle's tank capacity by more than 5% is automatically
+flagged for review by the Fleet Compliance team.
+
+Vehicle servicing follows a 12,000 km or 90-day interval, whichever
+comes first. Electric vehicles in the MeridianLast fleet follow a
+6,000 km or 120-day interval.
+
+================================================================
+SECTION 7: TECHNOLOGY SYSTEMS
+================================================================
+
+Meridian runs four core internal systems:
+
+ATLAS   — Warehouse Management System. Handles inbound receipt,
+          putaway, picking, and dispatch. Deployed at all eleven
+          facilities. Built in-house, first released 2015, currently
+          on version 9.3.
+
+COMPASS — Transport Management System. Route planning, driver
+          assignment, and proof of delivery. Vendor-supplied,
+          customized. Handles roughly 14,000 shipments per day.
+
+LEDGER  — Billing and client reconciliation. Integrates with ATLAS
+          for storage charges and COMPASS for freight charges.
+          Monthly invoice run closes on the 3rd of each month.
+
+PULSE   — Analytics and reporting layer. Reads from all three systems
+          above. Dashboards refresh every 15 minutes during operating
+          hours and hourly overnight.
+
+ATLAS and COMPASS exchange data through a message queue with a
+target latency of under 4 seconds. Any queue backlog exceeding 500
+messages triggers an automatic page to the on-call engineer.
+
+The technology team runs a two-week sprint cycle. Production
+deployments occur on Tuesdays and Thursdays between 02:00 and 04:00.
+No deployments are permitted between the 1st and 5th of any month due
+to the billing close window.
+
+================================================================
+SECTION 8: CLIENT SERVICE LEVELS
+================================================================
+
+Meridian offers three service tiers to contract clients:
+
+STANDARD  — Order-to-dispatch within 24 hours. Inventory accuracy
+            guarantee of 99.2%. Monthly reporting. No dedicated
+            account manager.
+
+PRIORITY  — Order-to-dispatch within 8 hours. Inventory accuracy
+            guarantee of 99.6%. Weekly reporting. Shared account
+            manager across up to six clients.
+
+PLATINUM  — Order-to-dispatch within 4 hours. Inventory accuracy
+            guarantee of 99.9%. Daily reporting and live dashboard
+            access. Dedicated account manager. Minimum annual
+            contract value of ₹2 crore.
+
+Service level breaches carry credits against the following month's
+invoice: 2% for Standard, 5% for Priority, and 9% for Platinum. A
+client experiencing three breaches within a rolling 90-day period may
+exit the contract without penalty.
+
+As of March 2026, Meridian serves 74 contract clients: 41 on Standard,
+26 on Priority, and 7 on Platinum. The largest client by revenue is a
+two-wheeler manufacturer served out of CHK-01 and HOS-01, accounting
+for 11.3% of total company revenue.
+
+================================================================
+SECTION 9: ESCALATION MATRIX
+================================================================
+
+Operational issues escalate along a defined path. Each level has a
+response window; if the window lapses without resolution, the issue
+automatically advances.
+
+  Level 1  Shift Supervisor            Response within 15 minutes
+  Level 2  Facility Manager            Response within 45 minutes
+  Level 3  Regional Operations Head    Response within 2 hours
+  Level 4  VP Operations               Response within 6 hours
+  Level 5  Chief Operating Officer     Response within 12 hours
+
+Certain issue types bypass the ladder and begin at a higher level:
+
+  - Any Level 4 safety incident begins at Escalation Level 4
+  - Any T5 inventory discrepancy begins at Escalation Level 3
+  - Any ATLAS outage exceeding 20 minutes begins at Escalation
+    Level 3
+  - Any Platinum client service breach begins at Escalation Level 2
+  - Any suspected theft or fraud begins at Escalation Level 4 and
+    additionally notifies the Internal Audit function directly
+
+The Regional Operations structure divides facilities into three
+regions: West (CHK-01, CHK-02, BHW-01, BHW-02, NAG-01), South (HOS-01,
+HOS-02, COI-01), and North-Gujarat (SAN-01, SAN-02, GUR-01).
+
+================================================================
+SECTION 10: PROCUREMENT AND VENDOR POLICY
+================================================================
+
+All purchases require a Purchase Requisition (PR) raised in LEDGER.
+Approval authority is tiered by value:
+
+  Up to ₹50,000            Facility Manager
+  ₹50,001 to ₹5,00,000     Regional Operations Head
+  ₹5,00,001 to ₹25,00,000  VP Operations
+  Above ₹25,00,000         Chief Operating Officer and Chief
+                           Financial Officer jointly
+
+Any purchase above ₹5,00,000 requires three competitive quotations
+unless the vendor is on the Approved Sole-Source Register. As of April
+2026 the register contains nine vendors, all in specialized equipment
+categories where alternatives are unavailable in India.
+
+New vendors undergo a 45-day onboarding review covering financial
+stability, statutory compliance, and a site visit for any vendor
+expected to exceed ₹20,00,000 in annual billing. Vendors are
+re-reviewed every 24 months.
+
+Standard payment terms are net 45 days from invoice receipt. Vendors
+on the Sole-Source Register may negotiate net 30. No vendor is granted
+terms shorter than net 30 under any circumstance.
+
+================================================================
+END OF DOCUMENT
+================================================================
