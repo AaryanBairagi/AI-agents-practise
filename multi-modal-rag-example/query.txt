@@ -1,0 +1,49 @@
+Here's a test set organized by what each question actually exercises. I've included the answers so you can grade without re-reading.
+
+## Text chunks — baseline
+
+- How many layers are in the encoder and decoder stacks? → N = 6 each
+- What are the values of `d_model` and `d_ff` in the base model? → 512 and 2048
+- What optimizer was used, and with what beta values? → Adam, β₁ = 0.9, β₂ = 0.98, ε = 10⁻⁹
+- How many warmup steps were used? → 4000
+- What hardware was the model trained on? → one machine with 8 NVIDIA P100 GPUs
+- Why did the authors choose sinusoidal positional encodings over learned ones? → they may allow extrapolation to sequence lengths longer than those seen in training
+
+## Table-dependent — these need your AI-summary path
+
+These answers only exist in Table 1, 2, 3 or 4, so if your table extraction failed, they'll fail visibly.
+
+- What is the complexity per layer of a self-attention layer versus a recurrent layer? → O(n²·d) vs O(n·d²)
+- What is the maximum path length for a convolutional layer? → O(log_k(n))
+- How many parameters does the base model have compared to the big model? → 65M vs 213M
+- In the ablations, what BLEU score did single-head attention achieve? → 24.9, which is 0.9 BLEU below the best setting
+- What dropout rate and how many training steps did the big model use? → P_drop = 0.3, 300K steps
+- Which parser outperformed the Transformer on WSJ Section 23? → the Recurrent Neural Network Grammar (Dyer et al., generative, 93.3 F1)
+
+## Figure-dependent — the real multimodal test
+
+These require the vision model to have actually described the images. If `image_base64` was empty or the model was text-only, these are the ones that break.
+
+- In Figure 3, which word's attention pattern is shown, and at which layer? → 'making', layer 5 of 6
+- What do Figures 4 and 5 illustrate about individual attention heads? → heads 5 and 6 performing anaphora resolution on 'its'; different heads learning distinct, structure-related tasks
+- Describe the components shown in the Transformer architecture diagram. → embeddings, positional encoding, Add & Norm, multi-head and masked multi-head attention, feed-forward, linear, softmax
+
+## Multi-chunk synthesis
+
+- Compare the base and big models across every dimension reported. → pulls Section 5.2, Table 2 and Table 3
+- How long did training take, and what was the resulting BLEU on both tasks? → 12 hours base / 3.5 days big; 28.4 EN-DE, 41.8 EN-FR
+
+## One genuinely tricky question
+
+**"What BLEU score did the big model achieve on English-to-French?"**
+
+The paper says 41.8 in the abstract and Table 2, but 41.0 in Section 6.1 — an inconsistency in the original. Which number comes back tells you which chunk your retriever picked. A good answer would surface both.
+
+## Should be refused
+
+- What learning rate schedule did GPT-3 use? → not in this document
+- How many GPUs did the constituency parsing experiments use? → never stated
+
+## One caveat
+
+This paper is extremely well represented in any LLM's training data, so the model can answer most of the text questions without retrieving anything. To know your RAG is actually working, watch the tool call rather than the answer — or ask something a memorized answer won't cover, like "what does the chunk about restricted self-attention say about path length?" (→ O(n/r), with r the neighborhood size).
