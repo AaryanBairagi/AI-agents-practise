@@ -14,3 +14,4 @@ langchain_tavily
 ddgs
 streamlit
 faiss-cpu
+langchain_classic
