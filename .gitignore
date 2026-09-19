@@ -22,5 +22,17 @@ env/
 
 
 *.pyc
+
+# Vector databases / local indexes
+**/vector-store-dir/
+**/vector-store-*/
+**/chroma.sqlite3
+
+# Temporary local vector stores
+**/temp-new/
+
+# FAISS indexes
 faiss-index/
+
+# Streamlit secrets
 .streamlit/secrets.toml
