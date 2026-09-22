@@ -15,3 +15,5 @@ ddgs
 streamlit
 faiss-cpu
 langchain_classic
+numpy
+psycopg2-binary
