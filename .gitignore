@@ -36,3 +36,11 @@ faiss-index/
 
 # Streamlit secrets
 .streamlit/secrets.toml
+
+# Vector database generated files
+**/*.bin
+**/chroma.sqlite3
+
+# Vector database directories
+**/index_docs/
+**/vector-path/
