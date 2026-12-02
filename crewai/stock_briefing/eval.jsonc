@@ -1,0 +1,30 @@
+// crewai-eval — what "good" means for this crew.
+//
+// Written from your last run: every criterion below is a task's own
+// `expected_output`, which is the bar the crew set for itself. Say what YOU
+// want judged and the next `crewai eval` uses it.
+//
+// Each entry in `criteria` is one yes/no question about the final output, asked
+// and answered on its own. Write them so they can be answered from the output
+// alone — specific to this crew's job, not "is it well written".
+//
+// `task_criteria` and `agent_criteria` ask about one step instead: keyed by a
+// task's name or an agent's role, judged against that step's own output.
+//
+// `assertions` are checked in code, never by a judge: contains, not_contains,
+// regex, min_length, json_parses.
+{
+  "schema": "crewai.eval/v1",
+  "dataset": [
+    {
+      "id": "trace-1",
+      "inputs": {
+        "ticker": "AAPL"
+      },
+      "expected_output": "A structured technical analysis report for the requested stock containing: 1. Company name and ticker symbol. 2. Latest available closing price and date of the observation. 3. Historical price performance and percentage returns. 4. Trading volume analysis, including unusual volume movements where identifiable. 5. SMA20, SMA50, and SMA200 numerical values with interpretations. 6. RSI(14) numerical value and momentum interpretation. 7. MACD, signal line, and histogram values with interpretation. 8. Potential support and resistance levels, with the methodology used to identify them. 9. Overall technical assessment classified as bullish, bearish, or neutral, supported by evidence. 10. Key risks, conflicting signals, and limitations. Include tables where appropriate. Clearly distinguish retrieved market data, calculated indicators, and analytical interpretations. Never invent missing values.",
+      "criteria": [
+        "The final output satisfies the task's expected output: A structured technical analysis report for the requested stock containing: 1. Company name and ticker symbol. 2. Latest available closing price and date of the observation. 3. Historical price performance and percentage returns. 4. Trading volume analysis, including unusual volume movements where identifiable. 5. SMA20, SMA50, and SMA200 numerical values with interpretations. 6. RSI(14) numerical value and momentum interpretation. 7. MACD, signal line, and histogram values with interpretation. 8. Potential support and resistance levels, with the methodology used to identify them. 9. Overall technical assessment classified as bullish, bearish, or neutral, supported by evidence. 10. Key risks, conflicting signals, and limitations. Include tables where appropriate. Clearly distinguish retrieved market data, calculated indicators, and analytical interpretations. Never invent missing values."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "stock_briefing",
+
+  "agents": ["senior_market_analyst"],
+
+  "tasks": [
+    {
+      "name": "conduct_a_comprehensive_technical_task",
+      "description": "Conduct a comprehensive technical analysis of the specified stock ({ticker}). Analyze historical stock prices and trading volume over the most recent one-year period. Retrieve the required market data using the available tools. Calculate and interpret the 20-day, 50-day, and 200-day Simple Moving Averages (SMA), 14-day Relative Strength Index (RSI), and Moving Average Convergence Divergence (MACD) using 12-day, 26-day, and 9-day exponential moving averages. Examine historical returns, price momentum, volume trends, and potential support and resistance levels. Compare short-term, medium-term, and long-term trends. Identify bullish and bearish signals, including conflicting indicators. Only report numerical values supported by retrieved data and actual calculations. Do not invent technical indicators, chart patterns, prices, or market observations. If required data is unavailable, explicitly state this limitation.",
+      "expected_output": "The final answer MUST contain the complete technical analysis report itself, not a summary or notification that a report was created. Include all ten sections below, with actual numerical values and interpretations wherever supported by the retrieved data:\n\n1. Company name and ticker symbol.\n2. Latest available closing price and its observation date.\n3. Historical price performance, including one-year percentage return and daily change.\n4. Trading volume analysis, including latest volume, 20-day average volume, volume ratio, and unusual movements where identifiable.\n5. SMA20, SMA50, and SMA200 numerical values, with short-term, medium-term, and long-term trend interpretations.\n6. RSI(14) numerical value and momentum interpretation.\n7. MACD, signal line, and histogram values, with bullish or bearish interpretation.\n8. Potential support and resistance levels, including the methodology used to identify them.\n9. Overall technical assessment classified as BULLISH, BEARISH, or NEUTRAL, supported by the retrieved evidence.\n10. Key risks, conflicting indicators, limitations, and missing data.\n\nUse tables where appropriate. Clearly distinguish retrieved market data, calculated indicators, and analytical interpretations. Every section must contain its actual findings, not merely a statement that the section was completed. If a value is unavailable, explicitly state that it is unavailable and why. Never invent numerical values or technical signals.\n\nThe final answer must be self-contained. Do not say that the report has been saved to memory or is available elsewhere as a substitute for presenting it. Do not omit the report because it was stored in CrewAI memory.",      "agent": "senior_market_analyst",
+      "output_file": "AAPL_technical_analysis_report.md"
+    }
+
+  ],
+
+  "process": "sequential",
+  "verbose": true,
+  "memory": true,
+  "inputs": {}
+}
