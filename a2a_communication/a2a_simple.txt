@@ -1,0 +1,110 @@
+Good question. This is exactly the right thing to be confused about, because tasks and artifacts are where A2A stops looking like a plain API. Let's use McDonald's.
+
+The story: you walk into McDonald's
+
+1. You look at the menu board outside. It says what they sell and where to order.  
+→ That's the Agent Card.
+
+2. You ask the cashier "what time do you close?" They say "11pm." Done. There's no order and no order number, just a quick question and answer.  
+→ That's Lesson 1: the response's result contains just a Message. Quick answer, nothing to track.
+
+3. Now you say "one McAloo Tikki meal please." This time the cashier creates an order and gives you order number #47. You don't choose the number. The restaurant does.  
+→ That's a Task. The server creates the taskId, never the client.
+
+4. The cashier asks "which drink?" Your order is on hold until you answer. You say "Coke" and mention order #47, so they know which order you're talking about.  
+→ That's INPUTREQUIRED, and you reply with the same taskId.
+
+5. You watch the screen above the counter: "#47: Preparing... → #47: Ready!"  
+→ That's the task's status. You can look at the screen any time, and that's what GetTask does.
+
+6. Everything said about order #47 ("meal please", "which drink?", "Coke") is the conversation log.  
+→ That's the task's history (a list of Messages).
+
+7. Finally they hand you a tray: burger, fries, Coke, and a printed bill.  
+→ That tray is the Artifact. Each item on it is a Part.
+
+Here's order #47 drawn as a task. The diagram follows.
+
+"Why do we need the tray if the conversation is already saved?"
+
+Imagine McDonald's without a tray. The cashier finishes the conversation and says: "...Coke, yes. So, here's a burger, and also fries, and the bill says ₹199." Then they put the food in your hands one item at a time, mixed in with the talking.
+
+That's what happens when the result goes into a chat message. The food is buried in the conversation.
+
+The tray exists for 3 reasons, and these are the 3 reasons artifacts exist:
+
+1. The conversation is HOW you got it. The tray is WHAT you came for.  
+Nobody leaves McDonald's carrying the conversation. You leave with the tray.  
+→ history = how the work happened. artifacts = the actual output.
+
+2. Someone else may only want the tray.  
+A Zomato rider collecting order #47 doesn't care that you asked about drinks. They just pick up the bag.  
+→ In multi-agent systems (Lesson 7), the next agent only reads task["artifacts"] and ignores the chat.
+
+3. A tray holds different kinds of things.  
+The burger is for you to eat. The printed bill is for the accounting system to read.  
+→ The text part is for a human ("Your text has 9 words..."). The data part is for a program ({"words": 9}): no parsing needed, just data["words"]. That's exactly your Lesson 3 Stats agent.
+
+The same mapping in your own code (statsagent.py)
+
+python
+task = {                                   # ORDER #47
+    "id": str(uuid.uuid4()),               #   the order number (restaurant creates it)
+    "contextId": str(uuid.uuid4()),        #   your visit (see below)
+    "history": [message],                  #   the conversation at the counter
+    "artifacts": [],                       #   the tray, empty while cooking
+}
+...
+artifact = {                               # THE TRAY
+    "artifactId": ...,                     #   tray number
+    "name": "wordstats",                  #   "McAloo Tikki meal"
+    "parts": [
+        {"text": "Your text has..."},      #   the burger, for the human
+        {"data": stats, ...},              #   the bill, for the computer
+    ],
+}
+task["artifacts"].append(artifact)         # put the tray on the counter
+reply(task, "TASKSTATECOMPLETED",        # the screen says "#47 Ready!"
+      "Done! Your stats are in the artifact.")   # cashier: "here's your order"
+
+Notice that the status message ("Done! Your stats are in the artifact.") is just the cashier saying "here you go." The food is on the tray, not in that sentence.
+
+One more: contextId = your visit
+
+You finish your meal (order #47 is completed). Then you want ice cream. You can't add to order #47 because it's closed, so the cashier makes order #52. Both orders belong to the same visit.  
+→ New task, same contextId. That's the -32004 error from the booking agent: you can't add to a closed order.
+
+About your JSON-RPC summary, one small correction
+
+You said: "the response has another reply message." That's true sometimes. The response's result contains one of two things:
+
+| You asked | Like at McDonald's | result contains |
+| --- | --- | --- |
+| Something quick (Lesson 1 echo) | "What time do you close?" | {"message": ...}, just a reply, no order |
+| Something that needs work (Lesson 2+) | "One meal please" | {"task": ...}, an order with a number, status, history and a tray |
+
+And JSON-RPC itself is just the way you speak at the counter: "I want to SendMessage, here are the params, my token is id: 1." It's the envelope, not the food.
+
+The full mapping
+
+| McDonald's | A2A | Where in code |
+| --- | --- | --- |
+| Menu board outside | Agent Card | /.well-known/agent-card.json |
+| Talking at the counter (the format) | JSON-RPC | {"jsonrpc", "id", "method", "params"} |
+| One sentence spoken | Message | {"messageId", "role", "parts"} |
+| Order #47 | Task | TASKS[taskid] |
+| You choose... no, they give you #47 | Server creates taskId | str(uuid.uuid4()) in sendmessage |
+| "Which drink?" | INPUTREQUIRED | Greeter agent |
+| Order screen | status | task["status"]["state"] |
+| Checking the screen | GetTask | method == "GetTask" |
+| The whole conversation | history | task["history"] |
+| The tray | Artifact | task["artifacts"] |
+| Burger / fries / bill | Parts | artifact["parts"] |
+| Your visit | contextId | task["contextId"] |
+
+Check yourself (answer in your own words, no code):
+
+1.  If the Stats agent had no artifacts and put {"words": 9} in the chat message instead, what problem would another agent have?
+2.  At McDonald's, who chooses the order number? Who chooses the taskId in A2A?
+
+Once those two feel obvious, you're ready for Lesson 4. That's the "order screen" lesson: what happens when the kitchen takes a long time and you don't want to stand at the counter waiting.
