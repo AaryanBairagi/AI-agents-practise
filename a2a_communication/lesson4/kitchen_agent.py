@@ -35,7 +35,7 @@ def handle_agent_card():
 
 @app.post("/")
 async def rpc(request : Request):
-    body = request.json()
+    body = await request.json()
 
     request_id = body["id"]
     method = body["method"]
@@ -119,6 +119,11 @@ async def cook(task, food):
 
 
 def reply(task, state, text):
-    agent_msg = ""
-    task["state"] = state
+    agent_msg = {
+        "messageId" : str(uuid.uuid4()),
+        "role" : "ROLE_AGENT",
+        "parts" : [{"text" : text}]
+    }
+
+    task["status"] = {"state" : state, "message" : agent_msg}
     task["history"].append(agent_msg)
