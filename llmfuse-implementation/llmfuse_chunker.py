@@ -100,6 +100,7 @@ class LLMFuseChunker:
             part = sentences[start:start + self.window]
             for group in await self._group(part):
                 chunks.append(" ".join(part[n - 1] for n in group))   # numbers are 1-based
+                
         return chunks
 
 
